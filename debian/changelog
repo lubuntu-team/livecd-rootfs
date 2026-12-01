@@ -1,3 +1,9 @@
+livecd-rootfs (26.04.38) resolute; urgency=medium
+
+  * live-build/buildd/hooks/52-linux-virtual-image.binary: clear machine-id to ensure unique instance IDs on boot after dist-upgrade
+
+ -- Allen Abraham <allen.abraham@canonical.com>  Tue, 01 Dec 2026 17:57:51 -0500
+
 livecd-rootfs (26.04.37) resolute; urgency=medium
 
   [ Allen Abraham ]
